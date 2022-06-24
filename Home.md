@@ -1,4 +1,4 @@
-# Welcome to Airbode's wiki page!
+# Welcome to Airbodes wiki!
 
 
 ## [Feature List](./feature-list)
