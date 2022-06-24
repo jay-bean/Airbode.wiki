@@ -1,10 +1,5 @@
-# Feature List
+# Airbodes
 
-Spots
+Links to wiki pages? 
 
-Bookings
-
-Reviews
-
-Profiles?
-Messaging?
+Read me link? 
