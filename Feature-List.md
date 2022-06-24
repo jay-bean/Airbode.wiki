@@ -17,3 +17,8 @@
 * Users can view the bookings on their house
 * Users can edit their stay within a time period
 * Users can cancel stay within a time period
+
+### Reviews
+* Users can leave a review at a place they have stayed at
+* Users can edit and delete that review
+* Users can view all the reviews they have made
