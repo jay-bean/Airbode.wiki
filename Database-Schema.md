@@ -1,1 +1,1 @@
-# Airbodes PostgreSQL Database Schema
+# PostgreSQL Database Schema
