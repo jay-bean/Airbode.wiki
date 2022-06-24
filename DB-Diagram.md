@@ -1,1 +1,0 @@
-# Airbodes Database Schema

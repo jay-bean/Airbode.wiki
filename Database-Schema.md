@@ -1,0 +1,1 @@
+# Airbodes PostgreSQL Database Schema
