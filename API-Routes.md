@@ -6,9 +6,9 @@ POST `` /users ``
 
 ## Session
 
-*** GET `` /session ``
-***POST `` /session ``
-DELETE `` /session ``
+* GET `` /session ``
+* POST `` /session ``
+* DELETE `` /session ``
 
 ## Digs
 
