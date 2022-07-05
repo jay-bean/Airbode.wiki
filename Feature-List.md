@@ -15,7 +15,6 @@
 * Users can book a stay at someone else's home
 * Users can view their bookings they've made
 * Users can view the bookings on their house
-* Users can edit their stay within a time period
 * Users can cancel stay within a time period
 
 ### Reviews
