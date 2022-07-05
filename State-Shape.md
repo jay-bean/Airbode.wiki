@@ -1,10 +1,12 @@
+# State Shape
+
 ```
 store = {
   session: {},
   digs: {
       digId: {
           digData
-          images: {normalizedImageData}
+          images: [image array]
       }
   },
   reviews:{
