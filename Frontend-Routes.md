@@ -1,4 +1,4 @@
- `` /signup ``
+ ``` /signup ```
 Displays a signup form
 
 ``` /digs ```
