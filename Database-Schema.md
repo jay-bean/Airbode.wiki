@@ -1,3 +1,3 @@
 # PostgreSQL Database Schema
 
-![Database Schema](https://user-images.githubusercontent.com/46910262/182234054-b0240809-3ab0-479f-8ecb-78118734dd6e.png)
+![Database Schema](https://user-images.githubusercontent.com/46910262/175721773-12648fe0-6d53-4516-8893-1acaae02de81.png)
